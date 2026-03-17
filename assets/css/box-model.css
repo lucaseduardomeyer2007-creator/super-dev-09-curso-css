@@ -1,0 +1,22 @@
+img{
+    width: 200px;
+
+    /*Segundo elemento do tipo img*/
+    img:nth-of-type(2){
+    width: 300px;
+    }
+
+/*Terceiro elemento do tipo img */ 
+img:nth-of-type(3){
+width: 400px;
+}
+
+p{
+width: 500px;
+height: 100px;
+background-color: #ff7f50;
+color: #ffffff;
+text-align: center;
+}
+
+}
