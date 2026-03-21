@@ -1,0 +1,26 @@
+div{
+margin-bottom: 20px;
+text-align: center;
+color: purple;
+font-weight:bold; /* negrito*/
+background-color: rgb(49, 15, 91)
+}
+
+h1{
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+p{
+font-family: arial;
+color: blue;
+}
+
+body{
+background-color: blanchedalmond;
+}
+img{
+height: 400px;
+margin-right: 45px;
+}
